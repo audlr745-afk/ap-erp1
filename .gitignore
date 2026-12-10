@@ -1,0 +1,7 @@
+# 로컬 데이터베이스(거래처·품목 등 실제 데이터)는 저장소에 넣지 않습니다
+data/*.db
+data/*.db-journal
+
+__pycache__/
+*.pyc
+.DS_Store
